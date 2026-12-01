@@ -1,7 +1,6 @@
 # WiFi - UART Bridge
 
-This is arduino firmware to create a UDP to UART bridge device on an ESP32.
-It has subsequently been updated to support TCP connections as well.
+This is arduino firmware to create a UDP to UART and TCP to uart bridge device on an ESP32.
 
 The ESP32 is configured as in _STA mode, i.e. must be connected to a router. The settings are managed over Serial, via a command-line interface.
 
